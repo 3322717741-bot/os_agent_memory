@@ -1,0 +1,42 @@
+[
+  {
+    "text": "麒麟操作系统是基于 Linux 内核的国产操作系统",
+    "source": [
+      "wiki"
+    ],
+    "metadata": {},
+    "created_at": "2026-06-18T18:48:37.782423"
+  },
+  {
+    "text": "OS Agent 需要记忆用户的操作偏好和习惯",
+    "source": [
+      "doc"
+    ],
+    "metadata": {},
+    "created_at": "2026-06-18T18:48:37.782445"
+  },
+  {
+    "text": "向量检索可以快速找到相似的知识条目",
+    "source": [
+      "design"
+    ],
+    "metadata": {},
+    "created_at": "2026-06-18T18:48:37.782463"
+  },
+  {
+    "text": "用户偏好：使用 vim 作为默认编辑器",
+    "source": [
+      "behavior"
+    ],
+    "metadata": {},
+    "created_at": "2026-06-18T18:48:37.782478"
+  },
+  {
+    "text": "用户经常使用 git 进行版本管理",
+    "source": [
+      "behavior"
+    ],
+    "metadata": {},
+    "created_at": "2026-06-18T18:49:45.692217"
+  }
+]

@@ -1,0 +1,61 @@
+[
+  {
+    "user_id": "user_001",
+    "type": "editor",
+    "value": "vscode",
+    "scene": "coding",
+    "confidence": 0.95,
+    "version": 2,
+    "old_versions": [
+      {
+        "value": "vim",
+        "updated_at": "2026-06-18T18:49:09.716372"
+      }
+    ],
+    "created_at": "2026-06-18T18:49:09.716367",
+    "updated_at": "2026-06-18T18:49:09.716374"
+  },
+  {
+    "user_id": "user_001",
+    "type": "theme",
+    "value": "dark",
+    "scene": "coding",
+    "confidence": 1.0,
+    "version": 1,
+    "old_versions": [],
+    "created_at": "2026-06-18T18:49:09.716376",
+    "updated_at": "2026-06-18T18:49:09.716377"
+  },
+  {
+    "user_id": "test_user",
+    "type": "editor",
+    "value": "vscode",
+    "scene": "coding",
+    "confidence": 0.95,
+    "version": 6,
+    "old_versions": [
+      {
+        "value": "vim",
+        "updated_at": "2026-06-18T18:49:45.692479"
+      },
+      {
+        "value": "vscode",
+        "updated_at": "2026-06-18T18:49:45.692493"
+      },
+      {
+        "value": "vim",
+        "updated_at": "2026-06-20T15:58:32.141922"
+      },
+      {
+        "value": "vscode",
+        "updated_at": "2026-06-20T15:58:32.141934"
+      },
+      {
+        "value": "vim",
+        "updated_at": "2026-06-20T19:35:37.097866"
+      }
+    ],
+    "created_at": "2026-06-18T18:49:45.692475",
+    "updated_at": "2026-06-20T19:35:37.097882"
+  }
+]
